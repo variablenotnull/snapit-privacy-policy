@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapIt Privacy Policy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Space+Mono:wght@400;700&display=swap');
+
+  :root {
+    --ink: #0f172a;
+    --ink-soft: #475569;
+    --paper: #f4f6fb;
+    --card: #ffffff;
+    --accent: #2da6ff;
+    --accent-soft: rgba(45, 166, 255, 0.10);
+    --accent-line: rgba(45, 166, 255, 0.45);
+    --line: #e2e8f0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Fraunces', Georgia, serif;
+    color: var(--ink);
+    background:
+      radial-gradient(circle at 18% 12%, rgba(45,166,255,0.10), transparent 42%),
+      radial-gradient(circle at 88% 88%, rgba(45,166,255,0.07), transparent 46%),
+      var(--paper);
+    min-height: 100vh;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    padding: 56px 20px 80px;
+  }
+
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  /* Header with the SnapIt selection-box motif */
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+  .mark {
+    position: relative;
+    width: 52px; height: 52px;
+    border-radius: 13px;
+    background: linear-gradient(150deg, #3884ff, #1d1854);
+    flex-shrink: 0;
+    box-shadow: 0 8px 22px rgba(29,24,84,0.28);
+  }
+  .mark::before {
+    content: "";
+    position: absolute;
+    inset: 11px 11px 13px 11px;
+    border: 1.5px dashed rgba(255,255,255,0.9);
+    border-radius: 3px;
+  }
+  .mark::after {
+    content: "";
+    position: absolute;
+    right: 13px; bottom: 12px;
+    width: 0; height: 0;
+    border-left: 7px solid #fff;
+    border-right: 4px solid transparent;
+    border-bottom: 9px solid #fff;
+    transform: rotate(-18deg);
+    filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4));
+  }
+  .brand-name {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .brand-name span { color: var(--accent); }
+
+  h1 {
+    font-size: clamp(34px, 6vw, 52px);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+
+  .updated {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 36px;
+  }
+
+  /* The headline promise, framed like a selection */
+  .headline {
+    position: relative;
+    background: var(--accent-soft);
+    border: 1.5px solid var(--accent-line);
+    border-radius: 14px;
+    padding: 26px 28px;
+    margin-bottom: 40px;
+    font-size: 20px;
+    line-height: 1.5;
+  }
+  .headline b { font-weight: 600; }
+  .headline .handle {
+    position: absolute;
+    width: 9px; height: 9px;
+    background: var(--accent);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.18);
+  }
+  .h-tl { top: -5px; left: -5px; }
+  .h-tr { top: -5px; right: -5px; }
+  .h-bl { bottom: -5px; left: -5px; }
+  .h-br { bottom: -5px; right: -5px; }
+
+  section { margin-bottom: 34px; }
+
+  h2 {
+    font-size: 13px;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  h2::before {
+    content: "";
+    width: 18px; height: 1px;
+    background: var(--accent-line);
+  }
+
+  p { font-size: 17px; color: #1e293b; margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+
+  .list { list-style: none; margin-top: 6px; }
+  .list li {
+    position: relative;
+    padding-left: 26px;
+    font-size: 17px;
+    color: #1e293b;
+    margin-bottom: 11px;
+  }
+  .list li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 11px;
+    width: 8px; height: 8px;
+    border: 1.5px solid var(--accent);
+    border-radius: 2px;
+    background: var(--accent-soft);
+  }
+
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-line); }
+  a:hover { border-bottom-color: var(--accent); }
+
+  .divider {
+    height: 1px;
+    background: var(--line);
+    margin: 40px 0;
+  }
+
+  footer {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    color: var(--ink-soft);
+    letter-spacing: 0.03em;
+    line-height: 1.8;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="brand">
+      <div class="mark" aria-hidden="true"></div>
+      <div class="brand-name">Snap<span>It</span></div>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: 29 May 2026</div>
+
+    <div class="headline">
+      <span class="handle h-tl"></span>
+      <span class="handle h-tr"></span>
+      <span class="handle h-bl"></span>
+      <span class="handle h-br"></span>
+      <b>SnapIt does not collect, store, transmit, or share any of your data.</b>
+      Nothing you do in the extension ever leaves your browser.
+    </div>
+
+    <section>
+      <h2>What SnapIt does</h2>
+      <p>
+        SnapIt lets you drag a selection box over a web page and open all of the
+        links inside that box in new tabs at once. It only does this on the page
+        you are actively viewing, and only after you click the SnapIt icon.
+      </p>
+    </section>
+
+    <section>
+      <h2>Information we collect</h2>
+      <p>
+        None. SnapIt does not collect, record, or transmit any personal
+        information or browsing activity. There are no accounts, no analytics,
+        no tracking, and no servers involved.
+      </p>
+    </section>
+
+    <section>
+      <h2>How SnapIt uses page data</h2>
+      <p>
+        When you start a selection, SnapIt reads the positions of links on the
+        current page so it can work out which links fall inside the box you draw.
+        This happens entirely on your device, in the moment, and the information
+        is used only to open the tabs you selected.
+      </p>
+      <ul class="list">
+        <li>It is never saved or stored anywhere.</li>
+        <li>It is never sent to us or to any third party.</li>
+        <li>It is discarded the instant the selection finishes.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data sharing and selling</h2>
+      <p>
+        Because SnapIt collects no data, there is nothing to share, sell, or
+        transfer. We do not pass any information to advertisers, data brokers,
+        or any other party.
+      </p>
+    </section>
+
+    <section>
+      <h2>Permissions</h2>
+      <p>
+        SnapIt requests only the permissions it needs to function. The activeTab
+        permission lets it act on the page you are currently viewing when you
+        click the icon, and the scripting permission lets it place the selection
+        overlay on that page. Neither is used to gather or monitor your data.
+      </p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>
+        If this policy ever changes, the updated version will be posted on this
+        page with a new date at the top.
+      </p>
+    </section>
+
+    <div class="divider"></div>
+
+    <footer>
+      Questions about this policy? Contact: darshanlunagariya44@gmail.com<br>
+      SnapIt &middot; Privacy Policy
+    </footer>
+
+  </div>
+</body>
+</html>
